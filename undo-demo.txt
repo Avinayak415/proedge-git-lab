@@ -1,2 +1,3 @@
 Version 1 : Initial application configuration
 BROKEN: Application configuration error
+Version 2: Updated application configuration
